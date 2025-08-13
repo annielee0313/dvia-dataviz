@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    transition: background-color 0.1s ease;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(12, auto); 
+    grid-template-rows: repeat(5, auto);
+    gap: 10px;
+    width: 20vw;
+    align-items: center;
+    justify-content: center; 
+}
+
+.colorSquare {
+    width: 30px; 
+    height: 30px; 
+    background-color: white;
+    transition: background-color 0.5s ease;
+    border-bottom-right-radius: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Add this to your existing styles.css */
+#hexTime {
+    position: fixed;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: monospace;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    z-index: 100;
+    pointer-events: none;
+    mix-blend-mode: difference; /* This ensures text is visible on any background */
+}

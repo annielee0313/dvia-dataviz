@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Ensure the body takes up the full viewport height */
+  font-family: "Inter", sans-serif;
+  background: #fff;
+  color: #333;
+  position: relative; /* Ensure a relative position for the timeline */
+}
+
+#title {
+  position: fixed;
+  top: 30px;
+  font-size: 24px;
+  z-index: 15;
+  font-size: 24px;
+}
+
+#timeline {
+  position: fixed;
+  top: 100px; /* Adjust the vertical position of the timeline */
+  left: 50%; /* Center the timeline horizontally */
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  background-color: #fff; /* Change to your desired background color for the timeline */
+  padding: 10px; /* Adjust padding as needed */
+}
+
+#timeline span {
+  padding: 5px 20px;
+  margin-right: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#timeline span:hover {
+  background-color: #ccc; /* Change to the desired hover background color */
+  color: #fff; /* Change to the desired hover text color */
+}
+
+/* Add styles for the selected (clicked) year */
+#timeline span.selected {
+  background-color: #EE7149; /* Change to the desired selected background color */
+  color: #fff; /* Change to the desired selected text color */
+}
+
+#app {
+  position: relative; /* Ensure a relative position for #app */
+  z-index: 1; /* Set a z-index for #app (lower than the timeline) */
+}
