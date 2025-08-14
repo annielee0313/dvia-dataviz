@@ -61,3 +61,27 @@ populateGridColors();
 const currentHex = timeToHex();
 updateHexTimeDisplay(currentHex); // Set initial value
 setInterval(update, 1000);
+
+// Modal functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const infoButton = document.getElementById('infoButton');
+    const modal = document.getElementById('infoModal');
+    
+    // Open modal when info button is clicked
+    infoButton.addEventListener('click', function(e) {
+        e.stopPropagation();
+        modal.style.display = 'flex';
+    });
+    
+    // Close modal when clicking anywhere
+    document.addEventListener('click', function(e) {
+        if (modal.style.display === 'flex') {
+            modal.style.display = 'none';
+        }
+    });
+    
+    // Prevent modal from closing when clicking inside the modal
+    modal.querySelector('.modal-content').addEventListener('click', function(e) {
+        e.stopPropagation();
+    });
+});

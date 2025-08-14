@@ -8,8 +8,22 @@
     <script src="https://d3js.org/d3.v6.min.js"></script>
 </head>
 <body>
+    <!-- Info button in top-left corner -->
+    <button id="infoButton" aria-label="Project Information">i</button>
+    
+    <!-- Hex time positioned above the grid at 30% from top -->
     <div id="hexTime">#000000</div>
+    
     <div id="grid"></div>
+    
+    <!-- Info Modal -->
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <h2>HexClock</h2>
+            <p>The time (HH:MM:SS) becomes a hex color code that fills the page background, changing every second. A grid of 60 squares shows each second of the minute—when a second passes, its square turns white, creating a gradual filling effect.</p>
+        </div>
+    </div>
+    
     <script src="script.js"></script>
 </body>
 </html>
